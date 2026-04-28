@@ -88,7 +88,7 @@ export default function Hero() {
       </nav>
 
       {/* Main Content (Hero Section) */}
-      <main className="max-w-[1080px] mx-auto px-[32px] pt-[48px] pb-[64px]">
+      <main className="max-w-[1200px] mx-auto px-[32px] pt-[48px] pb-[64px]">
         
         {/* Page Header */}
         <div className="mb-[32px]">
@@ -161,10 +161,10 @@ export default function Hero() {
 
                 {/* Actions */}
                 <div className="col-span-1 flex items-center justify-end gap-[12px]">
-                  <button className="text-[#0058be] hover:text-[#004395] transition-colors p-[6px] rounded-[6px] hover:bg-[#e1e2ec]/50" aria-label="Edit">
+                  <button className="text-[#0058be] cursor-pointer hover:text-[#004395] transition-colors p-[6px] rounded-[6px] hover:bg-[#e1e2ec]/50" aria-label="Edit">
                     <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"></path><path d="m15 5 4 4"></path></svg>
                   </button>
-                  <button className="text-[#ba1a1a] hover:text-[#93000a] transition-colors p-[6px] rounded-[6px] hover:bg-[#ffdad6]/50" aria-label="Delete">
+                  <button className="text-[#ba1a1a] cursor-pointer hover:text-[#93000a] transition-colors p-[6px] rounded-[6px] hover:bg-[#ffdad6]/50" aria-label="Delete">
                     <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M3 6h18"></path><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path></svg>
                   </button>
                 </div>
@@ -174,7 +174,7 @@ export default function Hero() {
 
           {/* Footer Action */}
           <div className="px-[24px] py-[16px] border-t border-[#e1e2ec] flex justify-center bg-[#f9f9ff]/30">
-            <button className="text-[14px] font-bold text-[#0058be] hover:text-[#004395] transition-colors">
+            <button className="text-[14px] cursor-pointer font-bold text-[#0058be] hover:text-[#004395] transition-colors">
               View All 42 Items
             </button>
           </div>
